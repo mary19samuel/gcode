@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: radial-gradient(circle, #1b1b1b, #000);
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    border-radius: 12px;
+    background-color: rgb(22, 21, 21);
+  }
+  header nav a {
+    margin-left: 20px;
+    color: #ccc;
+    text-decoration: none;
+  }
+  .image{width: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+section{
+    color: white;
+    width: 50%;
+    margin-left: 50px;
+    display: flex;
+    gap: 90px;
+
+}
+.hero h1 {
+    font-size: 60px;
+    font-weight: 700;
+  }
+  
+  .hero h1 span {
+    color: #f7b500;
+  }
+  .note1{
+    font-size: 26px;
+  }
+  .note2{
+    padding-top: 17px;
+    color: rgb(148, 147, 146);
+  }
+  form {
+    display: flex;
+    margin-top: 20px;
+  }
+  
+  form select, form input, form button {
+    padding: 12px;
+    border-radius: 1px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  form button {
+    background: #f7b500;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 8px;
+  }
+
+  .number-box {
+    text-align:center                                                             ;
+    background: #3b3a3a;
+    border-radius: 25px;
+    padding: 20px;
+    width: 200px;
+    margin: 10px auto;
+    height: 110px;
+
+  }
+  .num{
+    background-color: rgb(142, 143, 143);
+    border-radius: 5px;
+  }
+  .goldenNumber {
+    font-size: 28px;
+    background: #0e0d0d;
+    margin-top: 19px;
+    padding: 15px;
+    border-radius: 10px;
+    color: #c2c1bc;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-color: #ccc;
+  }
+  .goldenNumber:hover{
+    color: #f7b500;
+    background-color: rgb(250, 246, 246);
+  }
